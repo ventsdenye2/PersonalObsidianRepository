@@ -11,22 +11,6 @@
             "id": "7e3cf150ce081c64",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "新标签页"
-            }
-          }
-        ]
-      },
-      {
-        "id": "814ee6ddff080486",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "4a683dc002330be7",
-            "type": "leaf",
-            "state": {
               "type": "graph",
               "state": {},
               "icon": "lucide-git-fork",
@@ -167,20 +151,41 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2026-05-25.md",
+                "file": "2026-06-01.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "2026-05-25 的大纲"
+              "title": "2026-06-01 的大纲"
+            }
+          },
+          {
+            "id": "facc04cf37d42ba5",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-chat-view",
+              "state": {},
+              "icon": "message-square",
+              "title": "Copilot"
+            }
+          },
+          {
+            "id": "c7ca8fde1f065e01",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "git-view"
             }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 427.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -191,16 +196,40 @@
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "copilot:Open Copilot Chat": false
     }
   },
-  "active": "7e3cf150ce081c64",
+  "active": "facc04cf37d42ba5",
   "lastOpenFiles": [
+    "copilot/copilot-conversations/移动文件夹不影响Obsidian@20260601_181532.md",
+    "Design Notes.canvas",
+    "Game Design Notes.md",
+    "2026-06-01.md",
+    "未命名.md",
+    "copilot/copilot-conversations/我是DeepSeek，由深度求索公司创造的AI助手！很高兴认识你。@20260601_175838.md",
+    "copilot/copilot-conversations/你好，这是什么模型@20260601_175640.md",
+    "copilot/copilot-conversations",
+    "copilot/copilot-custom-prompts/Clip Web Page.md",
+    "copilot/copilot-custom-prompts/Clip YouTube Transcript.md",
+    "copilot/copilot-custom-prompts/Rewrite as tweet thread.md",
+    "copilot/copilot-custom-prompts/Rewrite as tweet.md",
+    "copilot/copilot-custom-prompts/Remove URLs.md",
+    "copilot/copilot-custom-prompts/Generate glossary.md",
+    "copilot/copilot-custom-prompts/Generate table of contents.md",
+    "copilot/copilot-custom-prompts/Make longer.md",
+    "copilot/copilot-custom-prompts/Make shorter.md",
+    "copilot/copilot-custom-prompts/Emojify.md",
+    "copilot/copilot-custom-prompts/Explain like I am 5.md",
+    "copilot/copilot-custom-prompts/Simplify.md",
+    "copilot/copilot-custom-prompts/Summarize.md",
+    "copilot/copilot-custom-prompts/Translate to Chinese.md",
+    "copilot/copilot-custom-prompts/Fix grammar and spelling.md",
+    "copilot/copilot-custom-prompts",
+    "copilot",
     "2026-05-25.md",
     "未命名 1.base",
     "未命名.base",
-    "Game Design Notes.md",
-    "未命名.canvas",
     "欢迎.md"
   ]
 }

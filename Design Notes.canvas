@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"182d1721f206bcca","x":375,"y":452,"width":250,"height":60,"type":"text","text":"Game Design"},
+		{"id":"045df5d025c74059","type":"file","file":"Game Design Notes.md","x":300,"y":760,"width":400,"height":400}
+	],
+	"edges":[
+		{"id":"7869f6608616bc86","fromNode":"182d1721f206bcca","fromSide":"bottom","toNode":"045df5d025c74059","toSide":"top"}
+	]
+}

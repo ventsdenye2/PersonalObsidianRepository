@@ -1,1 +1,5 @@
-{}
+{
+  "theme": "system",
+  "accentColor": "#5cbaf5",
+  "cssTheme": "Minimal"
+}
